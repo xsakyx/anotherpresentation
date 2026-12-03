@@ -1,0 +1,22 @@
+Photographs (Wikimedia Commons), used in "You are living in the past":
+
+iris:  (author on the file page), CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Iris_of_human_male.jpg
+eye-sky:  (author on the file page), CC BY-SA 2.0
+  https://commons.wikimedia.org/wiki/File:World_through_her_eye_-_Flickr_-_shioshvili.jpg
+serve:  (author on the file page), CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:2013_Australian_Open_-_Guillaume_Rufin.jpg
+toss:  (author on the file page), CC BY-SA 2.0
+  https://commons.wikimedia.org/wiki/File:Petra_serve_(14359975800).jpg
+eye-side:  (author on the file page), CC BY-SA 2.0
+  https://commons.wikimedia.org/wiki/File:Eye_macro.jpg
+clock:  (author on the file page), CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Wall_clock_quartz.jpg
+feather:  (author on the file page), CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:The_pigeon_feather_in_hand.jpg
+peacock:  (author on the file page), CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Peacock_feather_close-up.jpg
+eye-brown:  (author on the file page), CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Eye_closeup_greebrown.jpg
+
+The 3D eye uses the iris photo above as its texture. Font: Satoshi by Indian Type Foundry (ITF Free Font License, fontshare.com). 3D: three.js (MIT).
