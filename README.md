@@ -2,7 +2,7 @@
 
 A short talk about how your brain builds what you see: it arrives late, has a blind spot, lands upside down, and cuts out three times a second.
 
-**Open it:** https://USERNAME.github.io/living-in-the-past/
+**Open it:** (https://xsakyx.github.io/anotherpresentation/)
 
 ## Controls
 
